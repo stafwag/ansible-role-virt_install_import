@@ -1,5 +1,5 @@
 - name: Import a virtual machine
-  gather_facts: no
+  gather_facts: false
   become: true
   hosts: localhost
   roles:
